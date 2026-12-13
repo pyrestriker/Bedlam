@@ -38,6 +38,20 @@ kpackagetool6 -t Plasma/Applet --upgrade org.bedlam.clock
 
 Then right-click your panel or desktop, pick **Add Widgets**, and add **Bedlam**.
 
+## Screenshots
+
+The Plasma 6 widget. The screenshots use example reminders.
+
+![The Bedlam widget on a desktop](screenshots/status.png)
+
+| Alarms | Edit an alarm |
+| --- | --- |
+| ![Alarm list](screenshots/alarms.png) | ![Alarm editor](screenshots/alarm-editor.png) |
+
+| Timers | Stopwatch |
+| --- | --- |
+| ![Timers](screenshots/timers.png) | ![Stopwatch](screenshots/stopwatch.png) |
+
 ## Web app
 
 Open the live app at [bedlam-o0o98g.freebuff.site](https://bedlam-o0o98g.freebuff.site).
