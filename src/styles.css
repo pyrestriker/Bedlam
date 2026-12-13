@@ -233,6 +233,7 @@
   --backdrop: rgba(40, 34, 24, 0.35);
   --ring-backdrop: rgba(250, 246, 239, 0.94);
   --ring-glow: rgba(255, 140, 60, 0.18);
+  --next-bg: rgba(255, 255, 255, 0.78);
   --shadow: rgba(60, 45, 20, 0.18);
   --shadow-strong: rgba(60, 45, 20, 0.28);
   --glow: rgba(255, 150, 60, 0.35);

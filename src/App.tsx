@@ -997,6 +997,10 @@ export default function App() {
               <a className="link" href={KOFI_URL}>
                 buy me a coffee on Ko-fi
               </a>
+              .{' '}
+              <a className="link" href="/sounds/CREDITS.md">
+                Sound credits
+              </a>
               .
             </p>
           </footer>

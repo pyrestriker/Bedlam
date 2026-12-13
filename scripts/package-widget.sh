@@ -15,5 +15,11 @@ fi
 
 out="$root/dist/bedlam-$version.tar.gz"
 mkdir -p "$root/dist"
-tar -czf "$out" -C "$(dirname "$widget")" "$(basename "$widget")"
+
+stage="$(mktemp -d)"
+trap 'rm -rf "$stage"' EXIT
+cp -a "$widget" "$stage/org.bedlam.clock"
+cp "$root/public/sounds/CREDITS.md" "$stage/CREDITS.md"
+cp "$root/LICENSE" "$stage/LICENSE"
+tar -czf "$out" -C "$stage" "org.bedlam.clock" "CREDITS.md" "LICENSE"
 echo "$out"
