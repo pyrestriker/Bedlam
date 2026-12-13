@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "AceMcCrank"
+      }
+    ],
+    "Category": "Date and Time",
+    "Description": "Bedlam wakes you with shuffled alarm sounds, plus timers and stopwatches",
+    "Icon": "alarm-symbolic",
+    "Id": "org.bedlam.clock",
+    "License": "MIT",
+    "Name": "Bedlam",
+    "Version": "0.1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

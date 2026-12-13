@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08090d" />
+    <meta
+      name="description"
+      content="Bedlam is an alarm clock that randomizes its alarm sound. Shuffle a set of sounds or cycle through them in order."
+    />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <script>
+      // Set the theme before the first paint so the page does not flash.
+      try {
+        var saved = localStorage.getItem('shuffle-alarm/theme/v1');
+        document.documentElement.dataset.theme =
+          saved === 'dark' || saved === 'light' ? saved : 'system';
+      } catch (error) {
+        document.documentElement.dataset.theme = 'system';
+      }
+    </script>
+    <title>Bedlam — the alarm clock that never sounds the same twice</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
